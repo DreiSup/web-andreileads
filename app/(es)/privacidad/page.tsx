@@ -11,7 +11,7 @@ export default function Page() {
   const { nombre, nif, domicilio } = sitio.titular;
   const email = <a href={`mailto:${sitio.email}`}>{sitio.email}</a>;
   return (
-    <PaginaLegal ruta={ruta} titulo={titulo} actualizado="15 de octubre de 2026">
+    <PaginaLegal ruta={ruta} titulo={titulo} actualizado="15 de diciembre de 2026">
       <Seccion titulo="1. Responsable">
         <p>
           {nombre}, con NIF {nif} y domicilio en {domicilio}. Contacto: {email}.
@@ -47,7 +47,7 @@ export default function Page() {
             propias condiciones.
           </li>
           <li>
-            El proveedor de correo electrónico de andreileads.com, [PROVEEDOR_EMAIL], si me escribes por email.
+            <strong>Zoho Corporation B.V.</strong> (Países Bajos, centro de datos en la UE), que gestiona el correo de andreileads.com.
           </li>
         </ul>
         <p>
@@ -56,7 +56,20 @@ export default function Page() {
           contractuales tipo aprobadas por la Comisión Europea.
         </p>
       </Seccion>
-      <Seccion titulo="6. Tus derechos">
+      <Seccion titulo="6. Si te he escrito yo (contacto comercial con empresas)">
+        <p>
+          Si te he enviado un email para ofrecerte mis servicios, tu email profesional y el nombre y los datos de
+          contacto de tu negocio salen de fuentes públicas: la web del negocio o su ficha de Google. Los uso solo
+          para ese contacto profesional con tu empresa, por interés legítimo (art. 6.1.f del RGPD y art. 19 de la
+          LOPDGDD).
+        </p>
+        <p>
+          Si contestas «no» o te opones, borro tus datos y solo guardo lo imprescindible (tu email o tu teléfono)
+          en una lista para no volver a contactarte. Si no contestas, los borro como mucho un año después del
+          último contacto.
+        </p>
+      </Seccion>
+      <Seccion titulo="7. Tus derechos">
         <p>
           Puedes pedir el acceso, la rectificación o la supresión de tus datos, oponerte a su tratamiento, pedir
           su limitación o su portabilidad escribiendo a {email}. Si crees que no he atendido bien tu petición,

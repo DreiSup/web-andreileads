@@ -14,8 +14,8 @@ export const sitio = {
   indexar: false,
   /** Datos del aviso legal (LSSI). Se rellenan antes de publicar. */
   titular: {
-    nombre: "Andrei Vrednicu",
-    nif: "[NIF]",
+    nombre: "Andrei Catalin Vrednicu",
+    nif: "Y2228992-F",
     domicilio: "[DOMICILIO]",
   },
   /** Vacío: el hueco de redes no se pinta. Máximo 3 para que quepa en una pantalla. */
