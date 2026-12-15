@@ -16,7 +16,7 @@ export const sitio = {
   titular: {
     nombre: "Andrei Catalin Vrednicu",
     nif: "Y2228992-F",
-    domicilio: "[DOMICILIO]",
+    domicilio: "Carrer Major, 46440 Almussafes (Valencia)",
   },
   /** Vacío: el hueco de redes no se pinta. Máximo 3 para que quepa en una pantalla. */
   redes: [] as Red[],

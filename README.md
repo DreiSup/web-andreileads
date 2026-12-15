@@ -32,7 +32,7 @@ Cada idioma tiene su layout raíz (`app/(es)/layout.tsx`, `app/(en)/layout.tsx`)
 
 ## Antes de publicar
 
-- [ ] `lib/sitio.ts` → `titular`: nombre y NIF puestos (15/12/2026); falta el domicilio (lo exige la LSSI).
+- [x] `lib/sitio.ts` → `titular`: nombre, NIF y domicilio (15/12/2026).
 - [x] Privacidad: proveedor del correo (Zoho Corporation B.V.) y apartado de contacto comercial por email (15/12/2026).
 - [ ] `WHATSAPP` en Vercel (Production y Preview).
 - [ ] `indexar: true` en `lib/sitio.ts` (activa index, robots y sitemap).
