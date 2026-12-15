@@ -32,8 +32,8 @@ Cada idioma tiene su layout raíz (`app/(es)/layout.tsx`, `app/(en)/layout.tsx`)
 
 ## Antes de publicar
 
-- [ ] `lib/sitio.ts` → `titular`: nombre, NIF y domicilio reales (los exige la LSSI).
-- [ ] Privacidad: sustituir `[PROVEEDOR_EMAIL]` por el proveedor del correo de andreileads.com.
+- [x] `lib/sitio.ts` → `titular`: nombre, NIF y domicilio (15/12/2026).
+- [x] Privacidad: proveedor del correo (Zoho Corporation B.V.) y apartado de contacto comercial por email (15/12/2026).
 - [ ] `WHATSAPP` en Vercel (Production y Preview).
 - [ ] `indexar: true` en `lib/sitio.ts` (activa index, robots y sitemap).
 - [ ] Vercel Pro si el repo es privado de la organización (Hobby no admite uso comercial).
